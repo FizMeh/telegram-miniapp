@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #f5eee5;
+    background: linear-gradient(145deg, #242019, #11100e 65%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #e4c28b;
+    margin-bottom: 12px;
+}
+
+section > p {
+    color: #b8aa96;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Сетка карточек */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(228, 194, 139, 0.2);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* Изображения карточек */
+
+.item img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #29251f;
+}
+
+/* Основные кнопки */
+
+.btn {
+    width: 100%;
+    padding: 14px 10px;
+
+    border: 1px solid #b9955d;
+    border-radius: 9px;
+
+    background: linear-gradient(135deg, #c9a66b, #9e7946);
+    color: #17130e;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #e4c28b, #c9a66b);
+    box-shadow: 0 4px 15px rgba(201, 166, 107, 0.25);
+}
+
+/* Центрирование третьей карточки */
+
+.catalog-grid .centered-item {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 10px);
+}
+
+/* Фотография на экране выбора духов */
+
+.perfume-image {
+    max-width: 480px;
+    margin: 0 auto 20px;
+}
+
+.perfume-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Кнопки конкретных духов */
+
+.perfume-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.perfume-btn {
+    width: 100%;
+    padding: 17px;
+
+    border: 1px solid rgba(228, 194, 139, 0.35);
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.06);
+    color: #e4c28b;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.perfume-btn:hover {
+    background: rgba(201, 166, 107, 0.2);
+    border-color: #c9a66b;
+}
+
+/* Экран выбранного аромата */
+
+.result-item {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+.result-item h2 {
+    color: #e4c28b;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.result-item p {
+    color: #b8aa96;
+    line-height: 1.5;
+}
+
+/* Кнопка назад */
+
+.back-btn {
+    margin-top: 18px;
+}
+
+/* Скрытие экранов */
+
+[hidden] {
+    display: none !important;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 25px 14px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .grid {
+        gap: 12px;
+    }
+
+    .item {
+        padding: 9px;
+        gap: 10px;
+    }
+
+    .item img {
+        height: 145px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 12px 5px;
+    }
+
+    .catalog-grid .centered-item {
+        width: calc(50% - 6px);
+    }
+
+    .perfume-image img {
+        height: 190px;
+    }
+
+    .perfume-btn {
+        font-size: 14px;
+    }
+}

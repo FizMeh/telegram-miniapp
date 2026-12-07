@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Подбор парфюма</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Первый экран: выбор пола -->
+        <section id="gender-section">
+
+            <h1>Подбор парфюма</h1>
+            <p>Выберите, для кого подбираем аромат</p>
+
+            <div class="grid">
+
+                <div class="item">
+                    <img src="images/men.jpg" alt="Мужской парфюм">
+
+                    <button class="btn" onclick="selectGender('men')">
+                        Мужской
+                    </button>
+                </div>
+
+                <div class="item">
+                    <img src="images/women.jpg" alt="Женский парфюм">
+
+                    <button class="btn" onclick="selectGender('women')">
+                        Женский
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Второй экран: выбор направления -->
+        <section id="catalog-section" hidden>
+
+            <h1 id="catalog-title">Ароматы</h1>
+            <p>Выберите направление аромата</p>
+
+            <div class="grid catalog-grid">
+
+                <div class="item">
+                    <img id="fresh-img" src="images/men_fresh.jpg" alt="Свежий аромат">
+
+                    <button class="btn" onclick="selectCategory('fresh')">
+                        Свежий
+                    </button>
+                </div>
+
+                <div class="item">
+                    <img id="woody-img" src="images/men_woody.jpg" alt="Древесный аромат">
+
+                    <button class="btn" onclick="selectCategory('woody')">
+                        Древесный
+                    </button>
+                </div>
+
+                <div class="item centered-item">
+                    <img id="citrus-img" src="images/men_citrus.jpg" alt="Цитрусовый аромат">
+
+                    <button class="btn" onclick="selectCategory('citrus')">
+                        Цитрусовый
+                    </button>
+                </div>
+
+            </div>
+
+            <button class="btn back-btn" onclick="goBack('gender')">
+                Назад
+            </button>
+
+        </section>
+
+
+        <!-- Третий экран: выбор конкретных духов -->
+        <section id="perfume-section" hidden>
+
+            <h1 id="perfume-title">Выберите парфюм</h1>
+            <p>Выберите понравившийся аромат</p>
+
+            <!-- Фотография выбранного направления -->
+            <div class="item perfume-image">
+
+                <img
+                    id="category-photo"
+                    src="images/men_fresh.jpg"
+                    alt="Выбранное направление"
+                >
+
+            </div>
+
+            <!-- Кнопки с названиями духов -->
+            <div id="perfume-buttons" class="perfume-buttons"></div>
+
+            <button class="btn back-btn" onclick="goBack('category')">
+                Назад
+            </button>
+
+        </section>
+
+
+        <!-- Четвёртый экран: выбранный парфюм -->
+        <section id="result-section" hidden>
+
+            <h1>Ваш выбор</h1>
+            <p>Вы выбрали аромат:</p>
+
+            <div class="item result-item">
+
+                <h2 id="selected-perfume"></h2>
+
+                <p id="selected-description"></p>
+
+            </div>
+
+            <button class="btn back-btn" onclick="goBack('perfumes')">
+                Назад
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
