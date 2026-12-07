@@ -208,3 +208,7 @@ tg.MainButton.onClick(function() {
     }
 
 });
+window.selectGender = selectGender;
+window.selectCategory = selectCategory;
+window.selectPerfume = selectPerfume;
+window.goBack = goBack;
